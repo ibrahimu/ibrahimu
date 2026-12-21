@@ -4,7 +4,7 @@
 
 منصة رصد إعلامي عربية للجهات الحكومية والشركات: الأخبار ومنصات التواصل والفيديو والبودكاست في مكان واحد، مع التنبيهات والتقارير.
 
-**[adud.sa](https://adud.sa)** · [X](https://x.com/adud_sa) · [LinkedIn](https://www.linkedin.com/company/adud-sa)
+**[adud.sa](https://adud.sa)** · [GitHub](https://github.com/adud-sa) · [X](https://x.com/adud_sa) · [LinkedIn](https://www.linkedin.com/company/adud-sa)
 
 ### تطبيقات
 
